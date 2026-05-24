@@ -1,6 +1,8 @@
 import { ArrowRight } from 'lucide-react';
 import ImagePlaceholder from './ImagePlaceholder';
 
+const RIDE_SHARE_IMAGE = 'https://media.base44.com/images/public/6a125735136531f7d1829c8c/62c69b725_57BAA8D3-8A02-4796-98C6-1D560CD57694.jpg';
+
 const services = [
   { num: '01', tag: 'Premium', title: 'Black Tie Service', desc: 'Where luxury meets convenience. Our white-glove service ensures a seamless, elegant travel experience with a personalized journey for every passenger.' },
   { num: '02', tag: 'Everyday', title: 'Ride Share Service', desc: 'Your convenient and affordable transportation solution. Book a ride through our user-friendly service and say goodbye to parking hassles and traffic stress.' },
@@ -28,7 +30,11 @@ export default function Services() {
             <div key={i} className={`group bg-[#1c1c1c] border border-[#d4af6a]/10 rounded-lg overflow-hidden hover:border-[#d4af6a]/40 hover:-translate-y-1 transition-all duration-300 ${s.full ? 'md:col-span-2' : ''}`}>
               <div className={`grid ${s.full ? 'md:grid-cols-3' : 'md:grid-cols-2'} gap-0`}>
                 <div className={`overflow-hidden ${s.full ? '' : ''}`}>
-                  <ImagePlaceholder label={s.title} aspectClass={s.full ? 'aspect-[3/1] md:aspect-[4/3]' : 'aspect-[4/3]'} className="rounded-none group-hover:scale-105 transition-transform duration-500" />
+                  {i === 1 ? (
+                    <img src={RIDE_SHARE_IMAGE} alt={s.title} className="w-full h-full aspect-[4/3] object-cover rounded-none group-hover:scale-105 transition-transform duration-500" />
+                  ) : (
+                    <ImagePlaceholder label={s.title} aspectClass={s.full ? 'aspect-[3/1] md:aspect-[4/3]' : 'aspect-[4/3]'} className="rounded-none group-hover:scale-105 transition-transform duration-500" />
+                  )}
                 </div>
                 <div className={`p-6 md:p-8 flex flex-col justify-center ${s.full ? 'md:col-span-2' : ''}`}>
                   <div className="text-[#d4af6a]/60 text-xs font-inter uppercase tracking-widest mb-3">{s.num} / {s.tag}</div>
