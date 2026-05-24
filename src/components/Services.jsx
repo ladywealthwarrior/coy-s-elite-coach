@@ -34,7 +34,7 @@ export default function Services() {
                   {i === 1 ? (
                     <img src={RIDE_SHARE_IMAGE} alt={s.title} className="w-full h-full aspect-[4/3] object-cover rounded-none group-hover:scale-105 transition-transform duration-500" />
                   ) : i === 4 ? (
-                    <img src={ALL_OCCASIONS_IMAGE} alt={s.title} className="w-full h-full aspect-[4/3] object-cover rounded-none group-hover:scale-105 transition-transform duration-500" />
+                    <img src={ALL_OCCASIONS_IMAGE} alt={s.title} className="w-full h-full aspect-[4/3] object-contain bg-[#1c1c1c] rounded-none group-hover:scale-105 transition-transform duration-500" />
                   ) : (
                     <ImagePlaceholder label={s.title} aspectClass={s.full ? 'aspect-[3/1] md:aspect-[4/3]' : 'aspect-[4/3]'} className="rounded-none group-hover:scale-105 transition-transform duration-500" />
                   )}
