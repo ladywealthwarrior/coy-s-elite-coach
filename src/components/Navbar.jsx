@@ -1,0 +1,47 @@
+import { useState } from 'react';
+import { Menu, X } from 'lucide-react';
+
+const links = [
+  { label: 'Home', href: '#home' },
+  { label: 'About', href: '#about' },
+  { label: 'Services', href: '#services' },
+  { label: 'Fleet', href: '#fleet' },
+  { label: 'Reviews', href: '#reviews' },
+  { label: 'Contact', href: '#contact' },
+];
+
+export default function Navbar() {
+  const [open, setOpen] = useState(false);
+
+  return (
+    <nav className="sticky top-0 z-50 bg-[#0a0a0a]/90 backdrop-blur-md border-b border-[#d4af6a]/20">
+      <div className="max-w-7xl mx-auto flex items-center justify-between px-4 md:px-8 h-20">
+        <a href="#home" className="flex items-center gap-3">
+          <span className="font-cinzel text-[#d4af6a] text-xl md:text-2xl font-semibold tracking-wide">COY'S ELITE COACH</span>
+        </a>
+        <div className="hidden md:flex items-center gap-8">
+          {links.map(l => (
+            <a key={l.href} href={l.href}
+              className="relative text-[13px] uppercase tracking-[0.15em] text-[#c8c8c8] font-inter hover:text-[#d4af6a] transition-colors group">
+              {l.label}
+              <span className="absolute left-0 -bottom-1 h-px w-0 bg-[#d4af6a] group-hover:w-full transition-all duration-300" />
+            </a>
+          ))}
+        </div>
+        <button onClick={() => setOpen(!open)} className="md:hidden text-[#d4af6a]">
+          {open ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
+        </button>
+      </div>
+      {open && (
+        <div className="md:hidden bg-[#0a0a0a] border-t border-[#d4af6a]/10 px-4 pb-4">
+          {links.map(l => (
+            <a key={l.href} href={l.href} onClick={() => setOpen(false)}
+              className="block py-3 text-[13px] uppercase tracking-[0.15em] text-[#c8c8c8] font-inter hover:text-[#d4af6a] border-b border-[#1c1c1c]">
+              {l.label}
+            </a>
+          ))}
+        </div>
+      )}
+    </nav>
+  );
+}
