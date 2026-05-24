@@ -37,7 +37,7 @@ export default function Hero() {
         </div>
         <motion.div {...fade(0.5)} className="relative">
           <div className="border border-[#d4af6a]/30 rounded-lg overflow-hidden bg-[#1c1c1c]">
-            <img src="https://media.base44.com/images/public/6a125735136531f7d1829c8c/d601cb688_DD4493A6-1D90-4C6F-AC04-58D492BA7987.jpeg" alt="Chevrolet Tahoe SUV Limousine" className="w-full h-auto aspect-[4/3] object-contain" />
+            <img src="https://media.base44.com/images/public/6a125735136531f7d1829c8c/b1f1e1089_ChatGPTImageMay23202610_36_28PM.png" alt="Chevrolet Tahoe SUV Limousine" className="w-full h-auto aspect-[4/3] object-contain" />
           </div>
           <div className="absolute bottom-4 left-4 bg-[#0a0a0a]/90 backdrop-blur border border-[#d4af6a]/20 rounded-lg px-4 py-3 flex items-center gap-3">
             <div className="flex gap-0.5">{[...Array(5)].map((_, i) => <Star key={i} className="w-3.5 h-3.5 fill-[#d4af6a] text-[#d4af6a]" />)}</div>
