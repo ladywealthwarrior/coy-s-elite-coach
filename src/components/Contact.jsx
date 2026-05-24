@@ -1,4 +1,15 @@
 import { Phone, Mail, MapPin, Calendar } from 'lucide-react';
+import { MapContainer, TileLayer, Circle, Marker, Popup } from 'react-leaflet';
+import 'leaflet/dist/leaflet.css';
+import L from 'leaflet';
+
+// Fix default marker icon for Leaflet
+delete L.Icon.Default.prototype._getIconUrl;
+L.Icon.Default.mergeOptions({
+  iconRetinaUrl: 'https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon-2x.png',
+  iconUrl: 'https://unpkg.com/leaflet@1.9.4/dist/images/marker-icon.png',
+  shadowUrl: 'https://unpkg.com/leaflet@1.9.4/dist/images/marker-shadow.png',
+});
 
 const items = [
   { icon: Phone, label: 'Call or Text', value: '(336) 909-7894', href: 'tel:3369097894' },
@@ -38,16 +49,26 @@ export default function Contact() {
             })}
           </div>
         </div>
-        <div className="relative bg-gradient-to-br from-[#1c1c1c] to-[#0a0a0a] border border-[#d4af6a]/10 rounded-lg aspect-square flex flex-col items-center justify-center overflow-hidden">
-          <div className="absolute inset-0 opacity-[0.02]" style={{ backgroundImage: 'linear-gradient(#d4af6a 1px, transparent 1px), linear-gradient(90deg, #d4af6a 1px, transparent 1px)', backgroundSize: '40px 40px' }} />
-          <div className="relative">
-            <div className="w-20 h-20 mx-auto rounded-full bg-[#d4af6a]/10 border border-[#d4af6a]/30 flex items-center justify-center mb-6 shadow-[0_0_40px_rgba(212,175,106,0.15)]">
-              <MapPin className="w-8 h-8 text-[#d4af6a]" />
-            </div>
-            <div className="text-center">
-              <h3 className="font-cinzel text-[#f5f1e8] text-lg tracking-wider mb-2">WE COME TO YOU</h3>
-              <p className="text-[#c8c8c8] font-inter text-sm">Mocksville, NC &amp; Surrounding Areas</p>
-            </div>
+        <div className="relative border border-[#d4af6a]/20 rounded-lg overflow-hidden" style={{ height: '420px' }}>
+          <MapContainer center={[36.0999, -80.2442]} zoom={10} style={{ height: '100%', width: '100%' }} scrollWheelZoom={false}>
+            <TileLayer
+              attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
+              url="https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png"
+            />
+            <Circle
+              center={[36.0999, -80.2442]}
+              radius={80000}
+              pathOptions={{ color: '#d4af6a', fillColor: '#d4af6a', fillOpacity: 0.08, weight: 1.5 }}
+            />
+            <Marker position={[35.8876, -80.6534]}>
+              <Popup>Mocksville, NC — Home Base</Popup>
+            </Marker>
+            <Marker position={[36.0999, -80.2442]}>
+              <Popup>Winston-Salem, NC</Popup>
+            </Marker>
+          </MapContainer>
+          <div className="absolute bottom-3 left-1/2 -translate-x-1/2 z-[1000] bg-[#0a0a0a]/80 backdrop-blur border border-[#d4af6a]/30 rounded-full px-4 py-1.5">
+            <span className="text-[#d4af6a] text-xs font-inter uppercase tracking-widest">We Come To You · Serving the Triad &amp; Beyond</span>
           </div>
         </div>
       </div>
