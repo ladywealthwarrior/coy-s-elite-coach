@@ -68,7 +68,7 @@ export default function Contact() {
             </Marker>
           </MapContainer>
           <div className="absolute bottom-3 left-1/2 -translate-x-1/2 z-[1000] bg-[#0a0a0a]/80 backdrop-blur border border-[#d4af6a]/30 rounded-full px-4 py-1.5">
-            <span className="text-[#d4af6a] text-xs font-inter uppercase tracking-widest">We Come To You · Serving the Triad &amp; Beyond</span>
+            <span className="text-[#d4af6a] text-xs font-inter uppercase tracking-widest">Serving Winston-Salem, NC &amp; Surrounding Areas</span>
           </div>
         </div>
       </div>
