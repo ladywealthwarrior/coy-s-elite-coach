@@ -38,7 +38,7 @@ export default function Fleet() {
           </a>
         </div>
         <div className="relative">
-          <ImagePlaceholder label="Tahoe Hero Shot" aspectClass="aspect-[4/3]" />
+          <img src="https://media.base44.com/images/public/6a125735136531f7d1829c8c/6036e9ba0_ChatGPTImageMay23202610_32_26PM.png" alt="Tahoe Hero Shot" className="w-full h-auto aspect-[4/3] object-cover rounded-lg" />
           <div className="absolute top-0 left-0 w-16 h-16 border-t-2 border-l-2 border-[#d4af6a]/30 pointer-events-none" />
           <div className="absolute bottom-0 right-0 w-16 h-16 border-b-2 border-r-2 border-[#d4af6a]/30 pointer-events-none" />
         </div>
