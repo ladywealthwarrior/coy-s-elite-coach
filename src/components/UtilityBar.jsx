@@ -6,7 +6,7 @@ export default function UtilityBar() {
       <div className="max-w-7xl mx-auto flex items-center justify-between text-xs font-inter tracking-wide">
         <div className="flex items-center gap-2 text-[#c8c8c8]">
           <MapPin className="w-3.5 h-3.5 text-[#d4af6a]" />
-          <span>Serving Mocksville, NC &amp; Surrounding Areas</span>
+          <span>Serving Winston-Salem, NC &amp; Surrounding Areas</span>
         </div>
         <div className="flex items-center gap-4">
           <a href="tel:3369097894" className="hidden sm:flex items-center gap-2 text-[#c8c8c8] hover:text-[#d4af6a] transition-colors">
