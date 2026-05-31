@@ -32,16 +32,16 @@ export default function Services() {
         <div className="grid md:grid-cols-2 gap-6">
           {services.map((s, i) => (
             <div key={i} className={`group bg-[#1c1c1c] border border-[#d4af6a]/10 rounded-lg overflow-hidden hover:border-[#d4af6a]/40 hover:-translate-y-1 transition-all duration-300 ${s.full ? 'md:col-span-2' : ''}`}>
-              <div className={`flex flex-col ${s.full ? 'md:grid md:grid-cols-3' : 'md:grid md:grid-cols-2'} gap-0`}>
+              <div className={`grid ${s.full ? 'md:grid-cols-3' : 'md:grid-cols-2'} gap-0`}>
                 <div className={`overflow-hidden ${s.full ? '' : ''}`}>
                   {i === 0 ? (
-                    <img src={BLACK_TIE_IMAGE} alt={s.title} className="w-full aspect-[4/3] object-cover object-top rounded-none group-hover:scale-105 transition-transform duration-500" />
+                    <img src={BLACK_TIE_IMAGE} alt={s.title} className="w-full aspect-[4/3] md:aspect-auto md:h-full object-cover object-top rounded-none group-hover:scale-105 transition-transform duration-500" />
                   ) : i === 1 ? (
-                    <img src={RIDE_SHARE_IMAGE} alt={s.title} className="w-full aspect-[4/3] object-cover object-top rounded-none group-hover:scale-105 transition-transform duration-500" />
+                    <img src={RIDE_SHARE_IMAGE} alt={s.title} className="w-full aspect-[4/3] md:aspect-auto md:h-full object-cover object-top rounded-none group-hover:scale-105 transition-transform duration-500" />
                   ) : i === 2 ? (
-                    <img src={AIRPORT_IMAGE} alt={s.title} className="w-full aspect-[4/3] object-cover object-top rounded-none group-hover:scale-105 transition-transform duration-500" />
+                    <img src={AIRPORT_IMAGE} alt={s.title} className="w-full aspect-[4/3] md:aspect-auto md:h-full object-cover object-top rounded-none group-hover:scale-105 transition-transform duration-500" />
                   ) : i === 3 ? (
-                    <img src={WEDDING_IMAGE} alt={s.title} className="w-full aspect-[4/3] object-cover object-top rounded-none group-hover:scale-105 transition-transform duration-500" />
+                    <img src={WEDDING_IMAGE} alt={s.title} className="w-full aspect-[4/3] md:aspect-auto md:h-full object-cover object-top rounded-none group-hover:scale-105 transition-transform duration-500" />
                   ) : i === 4 ? (
                     <img src={ALL_OCCASIONS_IMAGE} alt={s.title} className="w-full aspect-[4/3] object-contain bg-[#1c1c1c] rounded-none group-hover:scale-105 transition-transform duration-500" />
                   ) : (
