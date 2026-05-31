@@ -17,7 +17,7 @@ const services = [
 
 export default function Services() {
   return (
-    <section id="services" className="bg-[#141414] py-24 relative">
+    <section id="services" className="bg-[#2a2620] py-24 relative">
       <div className="absolute top-0 left-0 right-0 h-px bg-gradient-to-r from-transparent via-[#d4af6a]/40 to-transparent" />
       <div className="max-w-7xl mx-auto px-4 md:px-8">
         <div className="text-center mb-16">
@@ -31,7 +31,7 @@ export default function Services() {
         </div>
         <div className="grid md:grid-cols-2 gap-6">
           {services.map((s, i) => (
-            <div key={i} className={`group bg-[#1c1c1c] border border-[#d4af6a]/10 rounded-lg overflow-hidden hover:border-[#d4af6a]/40 hover:-translate-y-1 transition-all duration-300 ${s.full ? 'md:col-span-2' : ''}`}>
+            <div key={i} className={`group bg-[#3a342c] border border-[#d4af6a]/20 rounded-lg overflow-hidden hover:border-[#d4af6a]/50 hover:-translate-y-1 transition-all duration-300 ${s.full ? 'md:col-span-2' : ''}`}>
               <div className={`grid ${s.full ? 'md:grid-cols-3' : 'md:grid-cols-2'} gap-0`}>
                 <div className={`overflow-hidden ${s.full ? '' : ''}`}>
                   {i === 0 ? (
@@ -48,7 +48,7 @@ export default function Services() {
                     <ImagePlaceholder label={s.title} aspectClass={s.full ? 'aspect-[3/1] md:aspect-[4/3]' : 'aspect-[4/3]'} className="rounded-none group-hover:scale-105 transition-transform duration-500" />
                   )}
                 </div>
-                <div className={`p-6 md:p-8 flex flex-col justify-center bg-[#2a2620] ${s.full ? 'md:col-span-2' : ''}`}>
+                <div className={`p-6 md:p-8 flex flex-col justify-center bg-[#3a342c] ${s.full ? 'md:col-span-2' : ''}`}>
                   <div className="text-[#d4af6a]/60 text-xs font-inter uppercase tracking-widest mb-3">{s.num} / {s.tag}</div>
                   <h3 className="font-cinzel text-[#f5f1e8] text-xl md:text-2xl mb-3">{s.title}</h3>
                   <p className="text-[#c8c8c8] font-inter text-sm leading-relaxed mb-5">{s.desc}</p>
