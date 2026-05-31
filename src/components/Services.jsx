@@ -3,7 +3,7 @@ import ImagePlaceholder from './ImagePlaceholder';
 
 const BLACK_TIE_IMAGE = 'https://media.base44.com/images/public/6a125735136531f7d1829c8c/b551e600f_ChatGPTImageMay23202610_24_00PM.png';
 const AIRPORT_IMAGE = 'https://media.base44.com/images/public/6a125735136531f7d1829c8c/64b8586b8_ChatGPTImageMay23202610_25_19PM.png';
-const WEDDING_IMAGE = 'https://media.base44.com/images/public/6a125735136531f7d1829c8c/e1a417c70_ChatGPTImageMay23202610_26_57PM.png';
+const WEDDING_IMAGE = 'https://media.base44.com/images/public/6a125735136531f7d1829c8c/abffb6739_ChatGPTImageMay31202603_14_51PM.png';
 const RIDE_SHARE_IMAGE = 'https://media.base44.com/images/public/6a125735136531f7d1829c8c/691b5eded_ChatGPTImageMay23202610_28_39PM.png';
 const ALL_OCCASIONS_IMAGE = 'https://media.base44.com/images/public/6a125735136531f7d1829c8c/5414835ad_ChatGPTImageMay23202610_09_53PM.png';
 
@@ -48,7 +48,7 @@ export default function Services() {
                     <ImagePlaceholder label={s.title} aspectClass={s.full ? 'aspect-[3/1] md:aspect-[4/3]' : 'aspect-[4/3]'} className="rounded-none group-hover:scale-105 transition-transform duration-500" />
                   )}
                 </div>
-                <div className={`p-6 md:p-8 flex flex-col justify-center ${s.full ? 'md:col-span-2' : ''}`}>
+                <div className={`p-6 md:p-8 flex flex-col justify-center bg-[#2a2620] ${s.full ? 'md:col-span-2' : ''}`}>
                   <div className="text-[#d4af6a]/60 text-xs font-inter uppercase tracking-widest mb-3">{s.num} / {s.tag}</div>
                   <h3 className="font-cinzel text-[#f5f1e8] text-xl md:text-2xl mb-3">{s.title}</h3>
                   <p className="text-[#c8c8c8] font-inter text-sm leading-relaxed mb-5">{s.desc}</p>
