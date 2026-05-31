@@ -35,13 +35,13 @@ export default function Services() {
               <div className={`flex flex-col ${s.full ? 'md:grid md:grid-cols-3' : 'md:grid md:grid-cols-2'} gap-0`}>
                 <div className={`overflow-hidden ${s.full ? '' : ''}`}>
                   {i === 0 ? (
-                    <img src={BLACK_TIE_IMAGE} alt={s.title} className="w-full aspect-[4/3] object-cover rounded-none group-hover:scale-105 transition-transform duration-500" />
+                    <img src={BLACK_TIE_IMAGE} alt={s.title} className="w-full aspect-[4/3] object-cover object-top rounded-none group-hover:scale-105 transition-transform duration-500" />
                   ) : i === 1 ? (
-                    <img src={RIDE_SHARE_IMAGE} alt={s.title} className="w-full aspect-[4/3] object-cover rounded-none group-hover:scale-105 transition-transform duration-500" />
+                    <img src={RIDE_SHARE_IMAGE} alt={s.title} className="w-full aspect-[4/3] object-cover object-top rounded-none group-hover:scale-105 transition-transform duration-500" />
                   ) : i === 2 ? (
-                    <img src={AIRPORT_IMAGE} alt={s.title} className="w-full aspect-[4/3] object-cover rounded-none group-hover:scale-105 transition-transform duration-500" />
+                    <img src={AIRPORT_IMAGE} alt={s.title} className="w-full aspect-[4/3] object-cover object-top rounded-none group-hover:scale-105 transition-transform duration-500" />
                   ) : i === 3 ? (
-                    <img src={WEDDING_IMAGE} alt={s.title} className="w-full aspect-[4/3] object-cover rounded-none group-hover:scale-105 transition-transform duration-500" />
+                    <img src={WEDDING_IMAGE} alt={s.title} className="w-full aspect-[4/3] object-cover object-top rounded-none group-hover:scale-105 transition-transform duration-500" />
                   ) : i === 4 ? (
                     <img src={ALL_OCCASIONS_IMAGE} alt={s.title} className="w-full aspect-[4/3] object-contain bg-[#1c1c1c] rounded-none group-hover:scale-105 transition-transform duration-500" />
                   ) : (
