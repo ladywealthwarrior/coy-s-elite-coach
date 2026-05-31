@@ -5,7 +5,7 @@ const features = ['Fully Licensed & Insured', 'Professional Chauffeurs', 'Strict
 
 export default function About() {
   return (
-    <section id="about" className="bg-[#0a0a0a] py-24">
+    <section id="about" className="bg-[#2a2318] py-24">
       <div className="max-w-7xl mx-auto px-4 md:px-8 grid md:grid-cols-2 gap-12 md:gap-16 items-start">
         <div className="relative">
           <img src="https://media.base44.com/images/public/6a125735136531f7d1829c8c/57d5f0e77_ChatGPTImageMay23202610_46_29PM.png" alt="Chauffeur Photo" className="w-full h-auto aspect-[4/5] object-cover rounded-lg" />

@@ -3,7 +3,7 @@ const serviceLinks = ['Black Tie', 'Airport', 'Weddings', 'Ride Share', 'All Occ
 
 export default function SiteFooter() {
   return (
-    <footer className="bg-[#141414] border-t border-[#d4af6a]/15">
+    <footer className="bg-[#2a2318] border-t border-[#d4af6a]/15">
       <div className="max-w-7xl mx-auto px-4 md:px-8 py-16">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-10">
           <div className="col-span-2 md:col-span-1">

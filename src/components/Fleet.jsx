@@ -10,7 +10,7 @@ const specs = [
 
 export default function Fleet() {
   return (
-    <section id="fleet" className="bg-[#0a0a0a] py-24 relative overflow-hidden">
+    <section id="fleet" className="bg-[#1e1a14] py-24 relative overflow-hidden">
       <div className="absolute top-1/3 left-0 w-[500px] h-[500px] bg-[#d4af6a]/3 rounded-full blur-[150px] pointer-events-none" />
       <div className="absolute bottom-1/4 right-0 w-[400px] h-[400px] bg-[#d4af6a]/3 rounded-full blur-[120px] pointer-events-none" />
       <div className="relative max-w-7xl mx-auto px-4 md:px-8 grid md:grid-cols-2 gap-12 md:gap-16 items-center">

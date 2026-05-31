@@ -1,7 +1,7 @@
 export default function CTABand() {
   return (
-    <section className="relative py-24 bg-[#0a0a0a] overflow-hidden">
-      <div className="absolute inset-0 bg-gradient-to-b from-[#141414] to-[#0a0a0a]" />
+    <section className="relative py-24 bg-[#1e1a14] overflow-hidden">
+      <div className="absolute inset-0 bg-gradient-to-b from-[#2a2318] to-[#1e1a14]" />
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-[#d4af6a]/5 rounded-full blur-[150px] pointer-events-none" />
       <div className="relative text-center max-w-3xl mx-auto px-4">
         <h2 className="font-cinzel text-[#f5f1e8] text-3xl md:text-5xl mb-6">Ready to Ride in Style?</h2>

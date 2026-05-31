@@ -8,7 +8,7 @@ const reviews = [
 
 export default function Reviews() {
   return (
-    <section id="reviews" className="bg-[#0a0a0a] py-24 relative overflow-hidden">
+    <section id="reviews" className="bg-[#1e1a14] py-24 relative overflow-hidden">
       {/* Decorative quote */}
       <div className="absolute top-8 left-1/2 -translate-x-1/2 font-cormorant italic text-[#d4af6a]/[0.07] text-[300px] leading-none select-none pointer-events-none">"</div>
       <div className="relative max-w-7xl mx-auto px-4 md:px-8">
@@ -22,7 +22,7 @@ export default function Reviews() {
         </div>
         <div className="grid md:grid-cols-3 gap-6">
           {reviews.map((r, i) => (
-            <div key={i} className="bg-[#141414] border border-[#d4af6a]/10 rounded-lg p-8 hover:border-[#d4af6a]/30 hover:-translate-y-1 transition-all duration-300">
+            <div key={i} className="bg-[#2a2318] border border-[#d4af6a]/10 rounded-lg p-8 hover:border-[#d4af6a]/30 hover:-translate-y-1 transition-all duration-300">
               <div className="flex gap-0.5 mb-5">{[...Array(5)].map((_, j) => <Star key={j} className="w-4 h-4 fill-[#d4af6a] text-[#d4af6a]" />)}</div>
               <p className="font-cormorant italic text-[#f5f1e8] text-lg leading-relaxed mb-6">"{r.text}"</p>
               <div className="h-px bg-[#d4af6a]/15 mb-5" />

@@ -9,7 +9,7 @@ const items = [
 
 export default function OnboardExperience() {
   return (
-    <section className="bg-[#141414] py-24">
+    <section className="bg-[#2a2318] py-24">
       <div className="max-w-7xl mx-auto px-4 md:px-8">
         <div className="text-center mb-16">
           <div className="flex items-center justify-center gap-3 mb-4">

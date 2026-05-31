@@ -6,7 +6,7 @@ const fade = (delay) => ({ initial: { opacity: 0, y: 24 }, animate: { opacity: 1
 
 export default function Hero() {
   return (
-    <section id="home" className="relative min-h-[92vh] bg-[#0a0a0a] overflow-hidden flex items-center">
+    <section id="home" className="relative min-h-[92vh] bg-[#1e1a14] overflow-hidden flex items-center">
       {/* Gold radial glow */}
       <div className="absolute top-1/4 right-0 w-[600px] h-[600px] bg-[#d4af6a]/5 rounded-full blur-[150px] pointer-events-none" />
       {/* Grid pattern */}

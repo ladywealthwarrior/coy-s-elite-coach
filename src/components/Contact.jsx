@@ -20,7 +20,7 @@ const items = [
 
 export default function Contact() {
   return (
-    <section id="contact" className="bg-[#141414] py-24">
+    <section id="contact" className="bg-[#2a2318] py-24">
       <div className="max-w-7xl mx-auto px-4 md:px-8 grid md:grid-cols-2 gap-12 md:gap-16">
         <div>
           <div className="flex items-center gap-3 mb-4">
