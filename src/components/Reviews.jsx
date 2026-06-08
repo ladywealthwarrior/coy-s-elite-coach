@@ -10,7 +10,7 @@ export default function Reviews() {
   return (
     <section id="reviews" className="bg-[#1e1a14] py-24 relative overflow-hidden">
       {/* Decorative quote */}
-      <div className="absolute top-8 left-1/2 -translate-x-1/2 font-cormorant italic text-[#d4af6a]/[0.07] text-[300px] leading-none select-none pointer-events-none">"</div>
+      <div className="absolute top-8 left-1/2 -translate-x-1/2 font-cormorant italic text-[#d4af6a]/[0.07] text-[300px] leading-none select-none pointer-events-none" aria-hidden="true">"</div>
       <div className="relative max-w-7xl mx-auto px-4 md:px-8">
         <div className="text-center mb-16">
           <div className="flex items-center justify-center gap-3 mb-4">

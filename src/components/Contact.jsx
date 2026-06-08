@@ -49,7 +49,7 @@ export default function Contact() {
             })}
           </div>
         </div>
-        <div className="relative border border-[#d4af6a]/20 rounded-lg overflow-hidden" style={{ height: '420px' }}>
+        <div className="relative border border-[#d4af6a]/20 rounded-lg overflow-hidden" style={{ height: '420px' }} role="img" aria-label="Map showing service area around Mocksville, NC and Winston-Salem, NC">
           <MapContainer center={[36.0999, -80.2442]} zoom={10} style={{ height: '100%', width: '100%' }} scrollWheelZoom={false}>
             <TileLayer
               attribution='&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'

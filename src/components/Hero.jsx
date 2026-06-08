@@ -27,7 +27,7 @@ export default function Hero() {
             Luxury SUV limousine service for those who demand more than a ride. From black-tie affairs to airport transfers, Coy's Elite Coach delivers safety, comfort, and refined hospitality — every mile.
           </motion.p>
           <motion.div {...fade(0.45)} className="flex flex-wrap gap-4">
-            <a href="tel:3369097894" className="inline-flex items-center gap-2 bg-[#d4af6a] text-[#0a0a0a] px-7 py-3.5 rounded-full font-inter font-semibold text-sm uppercase tracking-wider hover:bg-[#e8c989] transition-all shadow-[0_4px_20px_rgba(212,175,106,0.25)] hover:shadow-[0_6px_30px_rgba(212,175,106,0.4)]">
+            <a href="tel:3369097894" aria-label="Call to book at (336) 909-7894" className="inline-flex items-center gap-2 bg-[#d4af6a] text-[#0a0a0a] px-7 py-3.5 rounded-full font-inter font-semibold text-sm uppercase tracking-wider hover:bg-[#e8c989] transition-all shadow-[0_4px_20px_rgba(212,175,106,0.25)] hover:shadow-[0_6px_30px_rgba(212,175,106,0.4)] focus:outline-none focus:ring-2 focus:ring-[#d4af6a] focus:ring-offset-2 focus:ring-offset-[#1e1a14]">
               Call to Book · (336) 909-7894
             </a>
             <a href="#services" className="inline-flex items-center gap-2 border border-[#d4af6a]/40 text-[#d4af6a] px-7 py-3.5 rounded-full font-inter font-medium text-sm uppercase tracking-wider hover:border-[#d4af6a] hover:bg-[#d4af6a]/5 transition-all">
