@@ -7,7 +7,9 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url))
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: './',
+  // Override at build time for a path other than domain root, e.g.
+  // VITE_BASE_PATH=/coy-s-elite-coach/ npm run build
+  base: process.env.VITE_BASE_PATH || '/',
   plugins: [
     react(),
   ],
