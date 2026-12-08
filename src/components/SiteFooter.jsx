@@ -1,3 +1,5 @@
+import LOGO_IMAGE from '@/assets/images/logo.png';
+
 const navLinks = ['Home', 'About', 'Services', 'Fleet', 'Reviews'];
 const serviceLinks = ['Black Tie', 'Airport', 'Weddings', 'Ride Share', 'All Occasions'];
 
@@ -7,7 +9,7 @@ export default function SiteFooter() {
       <div className="max-w-7xl mx-auto px-4 md:px-8 py-16">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-10">
           <div className="col-span-2 md:col-span-1">
-            <img src="https://media.base44.com/images/public/6a125735136531f7d1829c8c/fbd631614_CoysEliteCoachv31.png" alt="Coy's Elite Coach" className="h-20 w-auto mb-4" />
+            <img src={LOGO_IMAGE} alt="Coy's Elite Coach" className="h-20 w-auto mb-4" />
             <p className="text-[#c8c8c8] font-inter text-sm leading-relaxed mb-6">Luxury SUV limousine service. The best service at the best rates — across North Carolina.</p>
             <div className="flex gap-3">
               {['Facebook', 'Instagram'].map(s => (

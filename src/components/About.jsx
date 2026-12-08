@@ -1,5 +1,6 @@
 import { CheckCircle } from 'lucide-react';
 import ImagePlaceholder from './ImagePlaceholder';
+import ABOUT_IMAGE from '@/assets/images/about.png';
 
 const features = ['Fully Licensed & Insured', 'Professional Chauffeurs', 'Strict Safety Protocols', 'Always On Time'];
 
@@ -8,7 +9,7 @@ export default function About() {
     <section id="about" className="bg-[#2a2318] py-24">
       <div className="max-w-7xl mx-auto px-4 md:px-8 grid md:grid-cols-2 gap-12 md:gap-16 items-start">
         <div className="relative">
-          <img src="https://media.base44.com/images/public/6a125735136531f7d1829c8c/57d5f0e77_ChatGPTImageMay23202610_46_29PM.png" alt="Chauffeur Photo" className="w-full h-auto aspect-[4/5] object-cover rounded-lg" />
+          <img src={ABOUT_IMAGE} alt="Chauffeur Photo" className="w-full h-auto aspect-[4/5] object-cover rounded-lg" />
           {/* Gold corner accents */}
           <div className="absolute top-0 left-0 w-12 h-12 border-t-2 border-l-2 border-[#d4af6a]/40 rounded-tl-lg pointer-events-none" />
           <div className="absolute bottom-0 right-0 w-12 h-12 border-b-2 border-r-2 border-[#d4af6a]/40 rounded-br-lg pointer-events-none" />

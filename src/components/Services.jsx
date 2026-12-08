@@ -1,11 +1,10 @@
 import { ArrowRight } from 'lucide-react';
 import ImagePlaceholder from './ImagePlaceholder';
-
-const BLACK_TIE_IMAGE = 'https://media.base44.com/images/public/6a125735136531f7d1829c8c/b551e600f_ChatGPTImageMay23202610_24_00PM.png';
-const AIRPORT_IMAGE = 'https://media.base44.com/images/public/6a125735136531f7d1829c8c/64b8586b8_ChatGPTImageMay23202610_25_19PM.png';
-const WEDDING_IMAGE = 'https://media.base44.com/images/public/6a125735136531f7d1829c8c/abffb6739_ChatGPTImageMay31202603_14_51PM.png';
-const RIDE_SHARE_IMAGE = 'https://media.base44.com/images/public/6a125735136531f7d1829c8c/691b5eded_ChatGPTImageMay23202610_28_39PM.png';
-const ALL_OCCASIONS_IMAGE = 'https://media.base44.com/images/public/6a125735136531f7d1829c8c/5414835ad_ChatGPTImageMay23202610_09_53PM.png';
+import BLACK_TIE_IMAGE from '@/assets/images/service-black-tie.png';
+import AIRPORT_IMAGE from '@/assets/images/service-airport.png';
+import WEDDING_IMAGE from '@/assets/images/service-wedding.png';
+import RIDE_SHARE_IMAGE from '@/assets/images/service-rideshare.png';
+import ALL_OCCASIONS_IMAGE from '@/assets/images/service-all-occasions.png';
 
 const services = [
   { num: '01', tag: 'Premium', title: 'Black Tie Service', desc: 'Where luxury meets convenience. Our white-glove service ensures a seamless, elegant travel experience with a personalized journey for every passenger.' },
